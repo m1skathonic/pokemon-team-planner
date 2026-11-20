@@ -284,4 +284,11 @@ export default {
     "mega": true,
     "category": "rom-hack"
     },
+"emsea": {
+    "name": "Pokémon Emerald Seaglass",
+    "gen": 9,
+    "dex_slugs": ["emsea"],
+    "category": "rom-hack"
+    },
+
 };

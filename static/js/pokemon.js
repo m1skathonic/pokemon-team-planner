@@ -233,7 +233,8 @@ export default {
         "name": "Blastoise",
         "pokemon_type": [ "water" ],
         "custom_types": {
-            "pc": [ "water", "steel" ]
+            "pc": [ "water", "steel" ],
+            "emsea": [ "water", "steel" ]
         },
         "egg_group": [ "monster", "water_1" ],
         "gender": [ "mf" ],
@@ -310,7 +311,8 @@ export default {
         "name": "Butterfree",
         "pokemon_type": [ "bug", "flying" ],
         "custom_types": {
-            "pc": [ "bug", "psychic" ]
+            "pc": [ "bug", "psychic" ],
+            "emsea": [ "bug", "psychic" ]
         },
         "egg_group": [ "bug" ],
         "gender": [ "fd", "md" ],
@@ -544,6 +546,7 @@ export default {
         "pokemon_type": [ "poison" ],
         "custom_types": {
           "lazarus": [ "poison", "dark" ],
+          "emsea": [ "poison", "dark" ]
         },        
         "egg_group": [ "field", "dragon" ],
         "gender": [ "mf" ],
@@ -561,7 +564,8 @@ export default {
         "name": "Arbok",
         "pokemon_type": [ "poison" ],
         "custom_types": {
-          "lazarus": [ "poison", "dark" ]
+          "lazarus": [ "poison", "dark" ],
+          "emsea": [ "poison", "dark" ]
         },
         "egg_group": [ "field", "dragon" ],
         "gender": [ "mf" ],
@@ -907,6 +911,7 @@ export default {
         "pokemon_type": [ "fire" ],
         "custom_types": {
           "lazarus":  [ "fire", "fairy" ],
+           "emsea":  [ "fire", "fairy" ]
         },
         "egg_group": [ "field" ],
         "gender": [ "mf" ],
@@ -925,7 +930,9 @@ export default {
         "pokemon_type": [ "ice" ],
         "custom_types": {
           "lazarus":  [ "ice", "fairy" ],
-        },        "egg_group": [ "field" ],
+          "emsea":  [ "ice", "fairy" ]
+        },
+        "egg_group": [ "field" ],
         "gender": [ "mf" ],
         "gender_ratio": 6,
         "shape": 5,
@@ -941,6 +948,7 @@ export default {
         "pokemon_type": [ "fire" ],
         "custom_types": {
           "lazarus":  [ "fire", "fairy" ],
+          "emsea":  [ "fire", "fairy" ],
           "pc":  [ "fire", "ghost" ]
         },        
         "egg_group": [ "field" ],
@@ -1096,6 +1104,7 @@ export default {
         "pokemon_type": [ "bug", "grass" ],
         "custom_types": {
           "lazarus":  [ "bug", "ghost" ],
+          "emsea":  [ "bug", "ghost" ]
         },
         "egg_group": [ "bug", "grass" ],
         "gender": [ "mf" ],
@@ -1300,7 +1309,8 @@ export default {
         "name": "Golduck",
         "pokemon_type": [ "water" ],
         "custom_types": {
-            "pc": [ "water", "psychic" ]
+            "pc": [ "water", "psychic" ],
+            "emsea": [ "water", "psychic" ]
         },
         "egg_group": [ "water_1", "field" ],
         "gender": [ "mf" ],
@@ -1993,6 +2003,9 @@ export default {
         "form_id": 0,
         "name": "Farfetch'd",
         "pokemon_type": [ "normal", "flying" ],
+        "custom_types": {
+            "emsea": [ "fighting", "flying" ]
+        },
         "egg_group": [ "flying", "field" ],
         "gender": [ "mf" ],
         "gender_ratio": 4,
@@ -2027,7 +2040,8 @@ export default {
         "name": "Doduo",
         "pokemon_type": [ "normal", "flying" ],
         "custom_types": {
-          "lazarus":  [ "ground", "flying" ],
+            "lazarus":  [ "ground", "flying" ],
+            "emsea":  [ "ground", "flying" ]
         },
         "egg_group": [ "flying" ],
         "gender": [ "fd", "md" ],
@@ -2046,6 +2060,7 @@ export default {
         "pokemon_type": [ "normal", "flying" ],
         "custom_types": {
           "lazarus":  [ "ground", "flying" ],
+          "emsea":  [ "ground", "flying" ]
         },
         "egg_group": [ "flying" ],
         "gender": [ "fd", "md" ],
@@ -2063,6 +2078,7 @@ export default {
         "pokemon_type": [ "water" ],
         "custom_types": {
           "lazarus":  [ "water", "ice" ],
+          "emsea":  [ "water", "ice" ]
         },
         "egg_group": [ "water_1", "field" ],
         "gender": [ "mf" ],
@@ -2296,6 +2312,7 @@ export default {
         "pokemon_type": [ "psychic" ],
         "custom_types": {
           "lazarus":  [ "psychic", "dark" ],
+          "emsea":  [ "psychic", "dark" ]
         },
         "egg_group": [ "human_like" ],
         "gender": [ "fd", "md" ],
@@ -3723,6 +3740,7 @@ export default {
         "custom_types": {
           "lazarus":  [ "grass", "fairy" ],
           "pc":  [ "grass", "fairy" ],
+          "emsea":  [ "grass", "fairy" ]
         },
         "pc_type": [ "grass", "fairy" ],
         "egg_group": [ "monster", "grass" ],
@@ -3801,6 +3819,7 @@ export default {
         "custom_types": {
           "lazarus":  [ "fire", "ground" ],
           "pc":  [ "fire", "ground" ],
+          "emsea":  [ "fire", "ground" ]
         },
         "pc_type": [ "fire", "ground" ],
         "egg_group": [ "field" ],
@@ -3908,6 +3927,7 @@ export default {
         "custom_types": {
           "lazarus":  [ "water", "dark" ],
           "pc":  [ "water", "dark" ],
+          "emsea":  [ "water", "dark" ]
         },
         "egg_group": [ "monster", "water_1" ],
         "gender": [ "mf" ],
@@ -4005,6 +4025,7 @@ export default {
         "custom_types": {
           "lazarus":  [ "ghost", "flying" ],
           "pc":  [ "ghost", "flying" ],
+          "emsea":  [ "ghost", "flying" ]
         },
         "pc_type": [ "ghost", "flying" ],
         "egg_group": [ "flying" ],
@@ -4352,7 +4373,8 @@ export default {
         "name": "Bellossom",
         "pokemon_type": [ "grass" ],
         "custom_types": {
-            "pc": [ "grass", "fairy" ]
+            "pc": [ "grass", "fairy" ],
+            "emsea": [ "grass", "fairy" ]
         },
         "egg_group": [ "grass" ],
         "gender": [ "mf" ],
@@ -4429,7 +4451,8 @@ export default {
         "pokemon_type": [ "water" ],
         "custom_types": {
           "lazarus":  [ "water", "normal" ],
-          "pc":  [ "water", "grass" ],
+          "emsea":  [ "water", "normal" ],
+          "pc":  [ "water", "grass" ]
         },
         "egg_group": [ "water_1" ],
         "gender": [ "fd", "md" ],
@@ -4531,7 +4554,8 @@ export default {
         "name": "Sunflora",
         "pokemon_type": [ "grass" ],
         "custom_types": {
-            "pc": [ "grass", "fire" ]
+            "pc": [ "grass", "fire" ],
+            "emsea": [ "grass", "fire" ]
         },
         "egg_group": [ "grass" ],
         "gender": [ "mf" ],
@@ -5287,6 +5311,9 @@ export default {
         "form_id": 0,
         "name": "Granbull",
         "pokemon_type": [ "fairy" ],
+        "custom_types": {
+            "emsea": [ "fairy", "fighting" ]
+        },
         "past_type": { "generation": 6, "pokemon_type": [ "normal" ] },
         "egg_group": [ "field", "fairy" ],
         "gender": [ "mf" ],
@@ -5624,6 +5651,7 @@ export default {
         "custom_types": {
           "lazarus":  [ "water", "fire" ],
           "pc":  [ "water", "fire" ],
+          "emsea":  [ "water", "fire" ]
         },
         "egg_group": [ "water_1", "water_2" ],
         "gender": [ "fd", "md" ],
@@ -6190,6 +6218,9 @@ export default {
         "form_id": 0,
         "name": "Grovyle",
         "pokemon_type": [ "grass" ],
+        "custom_types": {
+            "emsea": [ "grass", "dragon" ]
+        },
         "egg_group": [ "monster", "dragon" ],
         "gender": [ "mf" ],
         "gender_ratio": 1,
@@ -6210,6 +6241,9 @@ export default {
         "form_id": 0,
         "name": "Sceptile",
         "pokemon_type": [ "grass" ],
+        "custom_types": {
+            "emsea": [ "grass", "dragon" ],
+        },
         "egg_group": [ "monster", "dragon" ],
         "gender": [ "mf" ],
         "gender_ratio": 1,
@@ -6836,6 +6870,9 @@ export default {
         "form_id": 0,
         "name": "Masquerain",
         "pokemon_type": [ "bug", "flying" ],
+        "custom_types": {
+            "emsea": [ "bug", "water" ]
+        },
         "egg_group": [ "water_1", "bug" ],
         "gender": [ "mf" ],
         "gender_ratio": 4,
@@ -6959,6 +6996,7 @@ export default {
         "pokemon_type": [ "bug", "flying" ],
         "custom_types": {
           "lazarus":  [ "bug", "dark" ],
+          "emsea": [ "bug", "dark" ]
         },
         "egg_group": [ "bug" ],
         "gender": [ "mf" ],
@@ -7252,6 +7290,9 @@ export default {
         "form_id": 0,
         "name": "Aggron",
         "pokemon_type": [ "steel", "rock" ],
+        "custom_types": {
+            "emsea": [ "steel", "dragon" ]
+        },
         "egg_group": [ "monster" ],
         "gender": [ "mf" ],
         "gender_ratio": 4,
@@ -7423,6 +7464,9 @@ export default {
         "form_id": 0,
         "name": "Volbeat",
         "pokemon_type": [ "bug" ],
+        "custom_types": {
+            "emsea": [ "bug", "electric" ]
+        },
         "egg_group": [ "bug", "human_like" ],
         "gender": [ "mo" ],
         "gender_ratio": 0,
@@ -7437,6 +7481,9 @@ export default {
         "form_id": 0,
         "name": "Illumise",
         "pokemon_type": [ "bug" ],
+        "custom_types": {
+            "emsea": [ "bug", "fairy" ]
+        },
         "egg_group": [ "bug", "human_like" ],
         "gender": [ "fo" ],
         "gender_ratio": 8,
@@ -7822,6 +7869,7 @@ export default {
         "pokemon_type": [ "normal", "flying" ],
         "custom_types": {
           "lazarus":  [ "flying", "fairy" ],
+          "emsea":  [ "flying", "fairy" ]
         },
         "egg_group": [ "flying", "dragon" ],
         "gender": [ "mf" ],
@@ -7840,6 +7888,7 @@ export default {
         "pokemon_type": [ "dragon", "flying" ],
         "custom_types": {
           "lazarus":  [ "dragon", "fairy" ],
+          "emsea":  [ "dragon", "fairy" ]
         },
         "egg_group": [ "flying", "dragon" ],
         "gender": [ "mf" ],
@@ -8131,6 +8180,9 @@ export default {
         "form_id": 0,
         "name": "Milotic",
         "pokemon_type": [ "water" ],
+        "custom_types": {
+            "emsea":  [ "water", "fairy" ]
+        },
         "egg_group": [ "water_1", "dragon" ],
         "gender": [ "fd", "md" ],
         "gender_ratio": 4,
@@ -8231,6 +8283,7 @@ export default {
         "pokemon_type": [ "ghost" ],
         "custom_types": {
           "lazarus":  [ "ghost", "normal" ],
+          "emsea": [ "ghost", "normal" ]
         },
         "egg_group": [ "amorphous" ],
         "gender": [ "mf" ],
@@ -8249,6 +8302,7 @@ export default {
         "pokemon_type": [ "ghost" ],
         "custom_types": {
           "lazarus":  [ "ghost", "normal" ],
+          "emsea": [ "ghost", "normal" ]
         },
         "egg_group": [ "amorphous" ],
         "gender": [ "mf" ],
@@ -8338,6 +8392,9 @@ export default {
         "form_id": 0,
         "name": "Chimecho",
         "pokemon_type": [ "psychic" ],
+        "custom_types": {
+            "emsea":  [ "psychic", "steel" ]
+        },
         "egg_group": [ "amorphous" ],
         "gender": [ "mf" ],
         "gender_ratio": 4,
@@ -8567,6 +8624,7 @@ export default {
         "pokemon_type": [ "water" ],
         "custom_types": {
           "lazarus":  [ "water", "dragon" ],
+          "emsea": [ "water", "dragon" ]
         },
         "egg_group": [ "water_1" ],
         "gender": [ "mf" ],
@@ -8589,6 +8647,7 @@ export default {
         "pokemon_type": [ "water" ],
         "custom_types": {
           "lazarus":  [ "water", "fairy" ],
+          "emsea": [ "water", "fairy" ]
         },
         "egg_group": [ "water_1" ],
         "gender": [ "mf" ],
@@ -10042,6 +10101,7 @@ export default {
         "name": "Mismagius",
         "pokemon_type": [ "ghost" ],
         "custom_types": {
+            "emsea": [ "ghost", "fairy" ],
             "pc": [ "ghost", "fairy" ]
         },
         "egg_group": [ "amorphous" ],
@@ -10100,6 +10160,9 @@ export default {
         "form_id": 0,
         "name": "Chingling",
         "pokemon_type": [ "psychic" ],
+        "custom_types": {
+            "emsea": [ "psychic", "steel" ]
+        },
         "egg_group": [ "undiscovered" ],
         "gender": [ "mf" ],
         "gender_ratio": 4,
@@ -10771,6 +10834,7 @@ export default {
         "name": "Electivire",
         "pokemon_type": [ "electric" ],
         "custom_types": {
+            "emsea": [ "electric", "fighting" ],
             "pc": [ "electric", "fighting" ]
         },
         "egg_group": [ "human_like" ],
@@ -10792,7 +10856,8 @@ export default {
         "name": "Magmortar",
         "pokemon_type": [ "fire" ],
         "custom_types": {
-            "pc": [ "fire", "fighting" ]
+            "pc": [ "fire", "fighting" ],
+            "emsea": [ "fire", "dark" ]
         },
         "egg_group": [ "human_like" ],
         "gender": [ "mf" ],
@@ -10829,7 +10894,8 @@ export default {
         "pokemon_type": [ "bug", "flying" ],
         "custom_types": {
             "lazarus": [ "bug", "dragon" ],
-            "pc": ["bug", "dragon" ]
+            "pc": ["bug", "dragon" ],
+            "emsea": ["bug", "dragon" ]
         },
         "egg_group": [ "bug" ],
         "gender": [ "mf" ],
@@ -10910,6 +10976,9 @@ export default {
         "form_id": 0,
         "name": "Porygon-Z",
         "pokemon_type": [ "normal" ],
+        "custom_types": {
+            "emsea": [ "normal", "electric" ],
+        },
         "egg_group": [ "mineral" ],
         "gender": [ "uk" ],
         "gender_ratio": -1,
