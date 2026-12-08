@@ -1280,6 +1280,32 @@ export default {
         "experience_group": "Medium Fast",
         "generation": 7
     },
+    "persian-mega": {
+        "base_id": 53,
+        "form_id": 2,
+        "name": "Persian",
+        "form_name": "Mega Persian",
+        "pokemon_type": [ "normal" ],
+        "egg_group": [ "field" ],
+        "gender": [ "mf" ],
+        "gender_ratio": 4,
+        "is_mega": true,
+        "is_battle_only": true,
+        "shape": 5,
+        "color": "yellow",
+        "experience_group": "Medium Fast",
+        "generation": 6,
+        "gender": [ "mf" ],
+        "gender_ratio": 4,
+        "is_mega": true,
+        "is_battle_only": true,
+        "shape": 10,
+        "color": "white",
+        "experience_group": "Slow",
+        "generation": 6,
+        "hidden_moves": { "strength": [ 6 ], "rock_smash": [ 6 ] }
+    },
+
     "psyduck": {
         "base_id": 54,
         "form_id": 0,

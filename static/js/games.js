@@ -290,5 +290,11 @@ export default {
     "dex_slugs": ["emsea"],
     "category": "rom-hack"
     },
-
+"cerul": {
+    "name": "Pokémon Ceruleum",
+    "gen": 9,
+    "dex_slugs": ["cerul"],
+    "mega": true,
+    "category": "rom-hack"
+    },
 };
